@@ -48,8 +48,6 @@ Code: [`train.py`](https://github.com/ASUKA36/steel-bar-intersection-recognition
 
 ---
 
-# 中文
-
 计算机科学与技术本科在读  
 信息科学与技术学院  
 北京化工大学  
